@@ -44,15 +44,15 @@ The `analyse.ipynb` notebook includes some examples on how to use the tracks and
 
 (19) : triaxiality inbetween half-mass radius and jacobi radius
 
-(20) : (polar) position angle of minor axis within jacobi radius
+(20) : polar position angle of minor axis within jacobi radius
 
-(21) : (polar) position angle of minor axis within half-mass radius
+(21) : polar position angle of minor axis within half-mass radius
 
-(22) : (polar) position angle of minor axis inbetween half-mass radius and jacobi radius
+(22) : polar position angle of minor axis inbetween half-mass radius and jacobi radius
 
-(23) : (azimuthal) position angle of minor axis within jacobi radius
+(23) : azimuthal position angle of minor axis within jacobi radius
 
-(24) : (azimuthal) position angle of minor axis within half-mass radius
+(24) : azimuthal position angle of minor axis within half-mass radius
 
-(25) : (azimuthal) position angle of minor axis inbetween half-mass radius and jacobi radius
+(25) : azimuthal position angle of minor axis inbetween half-mass radius and jacobi radius
 
